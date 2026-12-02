@@ -397,19 +397,6 @@
 
           <div class="overflow-hidden rounded-lg bg-neutral-100">
             <img
-              src="Assets/agent3.jpg"
-              alt="agent"
-              class="h-72 w-full object-cover"
-            />
-            <div class="p-4">
-              <h3 class="font-medium">Tranhu Tuan</h3>
-              <p class="text-sm text-neutral-500">Real Estate Agent</p>
-              <p class="mt-2 text-sm">4.6/ 75 reviews</p>
-            </div>
-          </div>
-
-          <div class="overflow-hidden rounded-lg bg-neutral-100">
-            <img
               src="Assets/agent2.jpg"
               alt="agent"
               class="h-72 w-full object-cover"
@@ -417,11 +404,50 @@
             <div class="p-4">
               <h3 class="font-medium">Helen Ray</h3>
               <p class="text-sm text-neutral-500">Real Estate Agent</p>
-              <p class="mt-2 text-sm">4.6/ 75 reviews</p>
+              <p class="mt-2 text-sm">4.8/ 75 reviews</p>
             </div>
           </div>
+
+          <form
+            id="contactForm"
+            class="rounded-lg bg-neutral-100 p-5 sm:col-span-2 lg:col-span-1"
+            action=""
+          >
+            <h3 class="font-medium">Book a call</h3>
+
+            <input
+              id="name"
+              type="text"
+              placeholder="Your Name"
+              class="mt-4 w-full rounded border border-neutral-300 px-3 py-2.5 text-sm"
+              required
+            />
+            <input
+              id="phone"
+              type="tel"
+              placeholder="Phone Number"
+              class="mt-4 w-full rounded border border-neutral-300 px-3 py-2.5 text-sm"
+              required
+            />
+
+            <button
+              type="submit"
+              class="mt-4 w-full rounded bg-black px-5 py-2.5 text-sm text-white hover:bg-neutral-700 transition-all duration-200"
+            >
+              Request a Call
+            </button>
+
+            <p id="formMsg" class="hidden mt-3 text-sm text-green-700"></p>
+          </form>
         </div>
       </div>
     </section>
+    <footer id="footer">
+      <div class="max-w-6xl mx-auto px-5 py-10">
+        <p class="text-sm text-neutral-500">
+          &copy; 2040 Dolmens Builders. All rights reserved.
+        </p>
+      </div>
+    </footer>
   </body>
 </html>
