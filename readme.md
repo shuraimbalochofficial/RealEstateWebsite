@@ -1,6 +1,6 @@
 # Dolmens Builders Website
 
-![Screenshot](github.com/shuraimbalochofficial/RealEstateWebsite/blob/main/Timelines%20SS/Capture5-HeroComplete.PNG?raw=true)
+![Screenshot](github.com/shuraimbalochofficial/RealEstateWebsite/blob/main/Timelines%20SS/Capture5-HeroComplete.PNG)
 
 # Description
 
