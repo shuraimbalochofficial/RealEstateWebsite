@@ -36,7 +36,7 @@ tabs.forEach(function (tab) {
     tab.classList.add("tab-active");
     tab.classList.remove("bg-neutral-200", "text-neutral-500");
 
-    showType(tab.dataset.type);
+    showType(tab.dataset.tab);
   });
 });
 
@@ -60,6 +60,3 @@ document
     msg.classList.remove("hidden");
     this.reset();
   });
-
-//   Website completed, Just JS not working so use AI and debug it,
-// Write readme and ship it
